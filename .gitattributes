@@ -1,0 +1,4 @@
+* text=auto
+*.png binary
+plugin/bin/* linguist-generated=true
+plugin/NOTICES.txt linguist-generated=true

@@ -1,0 +1,19 @@
+{
+  "name": "codex-companion-local",
+  "private": true,
+  "type": "module",
+  "version": "1.2.0",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "test": "node --test tests/*.test.mjs && python3 -B -m unittest discover -s tests",
+    "check": "npm run build && agy plugin validate --strict plugin && npm test"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/ext-apps": "1.7.5",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "esbuild": "0.28.2",
+    "lucide": "1.91.0",
+    "playwright-core": "1.66.0",
+    "zod": "^4.2.0"
+  }
+}

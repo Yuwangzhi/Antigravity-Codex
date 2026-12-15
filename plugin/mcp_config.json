@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "progress": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/bin/progress.cjs"],
+      "env": {"CODEX_COMPANION_VERSION": "1.2.0"}
+    }
+  }
+}

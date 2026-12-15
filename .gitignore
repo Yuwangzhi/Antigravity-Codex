@@ -1,0 +1,21 @@
+# macOS and development tools
+.DS_Store
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+coverage/
+test-results/
+playwright-report/
+*.log
+
+# Local settings and runtime data
+.env
+.env.*
+.npmrc
+.codex/
+.gemini/
+runs/
+
+# Versioned installation packages live in GitHub Releases
+/codex-companion-*.zip

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "codex-companion",
+  "displayName": "Codex 联动",
+  "description": "直接和 Gemini 聊。每次明确点名 Codex 时，由 Gemini 判断是否查资料、检查文件或动手修改，核验后给你解释。默认 xhigh、Fast 关，支持本次指定。右侧可查实际模型、时间线和 Token 用量。",
+  "version": "1.2.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "/codex 帮我看看这个项目最近改动里最值得关注的问题，先别改文件。",
+    "让 Codex 查一下官方文档，把我们刚才讨论的方案验证一遍。",
+    "查看 Codex 进度"
+  ]
+}
